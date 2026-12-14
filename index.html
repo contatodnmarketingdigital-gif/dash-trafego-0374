@@ -165,6 +165,7 @@
   <nav class="tabs nav2 viz-root">
     <button class="tab active" data-p="pr">Visão geral</button>
     <button class="tab" data-p="pd">Painel do dono</button>
+    <button class="tab" data-p="rs">Relatório da semana</button>
     <button class="tab" data-p="pp">Por produto</button>
     <button class="tab" data-p="pe">Estratégia</button>
     <button class="tab" data-p="po">Orgânico comparativo</button>
@@ -3510,6 +3511,221 @@
   </div>
   <!-- ============ /PAINEL E ============ -->
 
+  <!-- ============ PAINEL RS — RELATÓRIO DA SEMANA (gerar_rs) ============ -->
+  <div class="panel" id="rs">
+    <iframe id="rs-frame" title="Relatório da semana" style="width:100%;border:0;min-height:900px;display:block"
+      srcdoc="&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;pt-BR&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;meta name=&quot;robots&quot; content=&quot;noindex, nofollow&quot;&gt;
+&lt;title&gt;Brain Pro · Relatório da semana 07 a 13/12&lt;/title&gt;
+&lt;style&gt;
+:root{--azul:#1d4ed8;--azul3:#eff6ff;--tinta:#0b1220;--cinza:#64748b;--linha:#e2e8f0;--fundo:#f8fafc;--verde:#15803d;--verde2:#dcfce7;--verm:#b91c1c;--verm2:#fee2e2;--amar:#a16207;--amar2:#fef9c3}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,&quot;Segoe UI&quot;,Roboto,sans-serif;background:var(--fundo);color:var(--tinta);line-height:1.55;font-size:15px}
+.topo{background:var(--tinta);color:#fff;padding:22px 20px}
+.topo .in,.main{max-width:980px;margin:0 auto}
+.topo a{color:#bfdbfe;font-size:13px;text-decoration:none}
+.topo h1{margin:6px 0 4px;font-size:24px}
+.topo p{margin:0;color:#cbd5e1;font-size:13.5px}
+.main{padding:20px}
+.card{background:#fff;border:1px solid var(--linha);border-radius:14px;padding:20px 22px;margin-bottom:18px}
+h2{font-size:19px;margin:0 0 12px}
+h3{font-size:16px;margin:16px 0 6px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:18px}
+.kpi{background:#fff;border:1px solid var(--linha);border-radius:12px;padding:14px 16px}
+.kpi .r{font-size:12.5px;color:var(--cinza)}
+.kpi .v{font-size:24px;font-weight:700;margin:2px 0}
+.kpi .s{font-size:12.5px;color:var(--cinza)}
+.ok{color:var(--verde)} .ruim{color:var(--verm)} .medio{color:var(--amar)}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0 12px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--linha);vertical-align:top}
+th{font-size:12px;color:var(--cinza);font-weight:600;text-transform:uppercase;letter-spacing:.03em;background:var(--fundo)}
+td.n,th.n{text-align:right;white-space:nowrap}
+.tab{overflow-x:auto}
+.leitura{background:var(--azul3);border-left:4px solid var(--azul);padding:12px 14px;border-radius:8px;margin-top:10px}
+.alerta{background:var(--amar2);border-left:4px solid var(--amar);padding:12px 14px;border-radius:8px;margin-bottom:12px}
+.ruimbox{background:var(--verm2);border-left:4px solid var(--verm);padding:12px 14px;border-radius:8px;margin-bottom:12px}
+.bombox{background:var(--verde2);border-left:4px solid var(--verde);padding:12px 14px;border-radius:8px;margin-bottom:12px}
+.dias{display:flex;gap:8px;align-items:flex-end;height:150px;border-bottom:1px solid var(--linha);position:relative;margin:14px 0 4px;padding:0 4px}
+.dias .b{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+.dias .b i{display:block;width:70%;border-radius:6px 6px 0 0;background:var(--verde)}
+.dias .b i.abaixo{background:#ef4444}
+.dias .b span{font-size:12.5px;font-weight:700;margin-bottom:3px}
+.dias .meta{position:absolute;left:0;right:0;border-top:2px dashed #94a3b8}
+.dias .meta em{position:absolute;right:4px;top:-18px;font-size:11px;color:var(--cinza);font-style:normal}
+.rot{display:flex;gap:8px;padding:0 4px;font-size:12px;color:var(--cinza)}
+.rot div{flex:1;text-align:center}
+ol li,ul li{margin-bottom:8px}
+.imp{display:inline-block;background:var(--verde2);color:var(--verde);font-size:12px;font-weight:600;border-radius:20px;padding:1px 9px;margin-left:4px}
+.tag{display:inline-block;font-size:12px;font-weight:700;border-radius:20px;padding:1px 9px}
+.tag.s{background:var(--verde2);color:var(--verde)} .tag.n{background:var(--verm2);color:var(--verm)} .tag.p{background:var(--amar2);color:var(--amar)}
+.rodape{font-size:12.5px;color:var(--cinza);text-align:center;padding:10px 0 30px}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;div class=&quot;topo&quot;&gt;&lt;div class=&quot;in&quot;&gt;
+  &lt;h1&gt;Relatório da semana · 07 a 13/12&lt;/h1&gt;
+  &lt;p&gt;Brain Pro · feito em 14/12/2026 · comparado com 30/11 a 06/12 · fonte: Greenn, Voomp, Asaas e Meta (investido = Gerenciador × 1,1383 de imposto) · ROAS do tráfego = só vendas novas ÷ investido (recorrência à parte)&lt;/p&gt;
+&lt;/div&gt;&lt;/div&gt;
+&lt;div class=&quot;main&quot;&gt;
+
+&lt;div class=&quot;kpis&quot;&gt;
+  &lt;div class=&quot;kpi&quot;&gt;&lt;div class=&quot;r&quot;&gt;Faturado na semana&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;R$ 62.982&lt;/div&gt;&lt;div class=&quot;s ok&quot;&gt;+22% (antes R$ 51.516)&lt;/div&gt;&lt;/div&gt;
+  &lt;div class=&quot;kpi&quot;&gt;&lt;div class=&quot;r&quot;&gt;Vendas novas&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;R$ 48.844&lt;/div&gt;&lt;div class=&quot;s ok&quot;&gt;+42% · 29 vendas&lt;/div&gt;&lt;/div&gt;
+  &lt;div class=&quot;kpi&quot;&gt;&lt;div class=&quot;r&quot;&gt;Recorrência&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;R$ 14.138&lt;/div&gt;&lt;div class=&quot;s&quot;&gt;28 parcelas da Pós · fora do ROAS&lt;/div&gt;&lt;/div&gt;
+  &lt;div class=&quot;kpi&quot;&gt;&lt;div class=&quot;r&quot;&gt;Investido em tráfego&lt;/div&gt;&lt;div class=&quot;v ruim&quot;&gt;R$ 16.540&lt;/div&gt;&lt;div class=&quot;s ruim&quot;&gt;+84% (antes R$ 8.990)&lt;/div&gt;&lt;/div&gt;
+  &lt;div class=&quot;kpi&quot;&gt;&lt;div class=&quot;r&quot;&gt;ROAS do tráfego&lt;/div&gt;&lt;div class=&quot;v medio&quot;&gt;2,95×&lt;/div&gt;&lt;div class=&quot;s&quot;&gt;régua 3× · antes 3,82×&lt;/div&gt;&lt;/div&gt;
+  &lt;div class=&quot;kpi&quot;&gt;&lt;div class=&quot;r&quot;&gt;Leads da Pós&lt;/div&gt;&lt;div class=&quot;v ok&quot;&gt;88 / 70&lt;/div&gt;&lt;div class=&quot;s ok&quot;&gt;126% da meta · R$ 54 por lead&lt;/div&gt;&lt;/div&gt;
+  &lt;div class=&quot;kpi&quot;&gt;&lt;div class=&quot;r&quot;&gt;Vagal&lt;/div&gt;&lt;div class=&quot;v ruim&quot;&gt;19 vendas&lt;/div&gt;&lt;div class=&quot;s ruim&quot;&gt;R$ 573 cada (teto R$ 293)&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;card&quot;&gt;
+  &lt;h2&gt;Resumo de dona&lt;/h2&gt;
+  &lt;div class=&quot;bombox&quot;&gt;&lt;b&gt;Pós: meta batida.&lt;/b&gt; 88 leads de 70 (126%), a R$ 54 por lead, abaixo do alvo de R$ 80. A meta de 10 por dia saiu em 5 dos 7 dias. A Pós vendeu R$ 34.991 em vendas novas com R$ 4.795 de tráfego: ROAS de 7,3×. Mais verba na Pós funcionou.&lt;/div&gt;
+  &lt;div class=&quot;ruimbox&quot;&gt;&lt;b&gt;Vagal: semana ruim.&lt;/b&gt; A verba subiu 76% (R$ 10.893) e as vendas caíram de 28 para 19. Cada venda custou R$ 573, quase 2× o teto, e o ROAS ficou em 1,15×: o tráfego do Vagal quase só se pagou. &lt;b&gt;O buraco é o checkout:&lt;/b&gt; a página leva gente ao checkout como antes (10%), mas só 14% de quem abre o checkout paga (era 32%). Foram 14 carrinhos abandonados.&lt;/div&gt;
+  &lt;div class=&quot;alerta&quot;&gt;&lt;b&gt;No total&lt;/b&gt;, a empresa faturou mais (+22%), mas gastou quase o dobro em tráfego. O ROAS do tráfego caiu para 2,95×, abaixo da régua de 3×. Quem puxou para baixo foi o Vagal.&lt;/div&gt;
+  &lt;div class=&quot;leitura&quot;&gt;&lt;b&gt;As 3 decisões da semana:&lt;/b&gt;
+    &lt;ol style=&quot;margin:8px 0 0&quot;&gt;
+      &lt;li&gt;&lt;b&gt;Vagal: consertar o checkout antes de pôr verba.&lt;/b&gt; Fazer uma compra de teste hoje, conferir preço, oferta e Pix depois do fim da Black, e ligar a recuperação dos 14 carrinhos. Enquanto o custo por venda estiver acima de R$ 293, segurar a verba em cerca de R$ 900 por dia.&lt;/li&gt;
+      &lt;li&gt;&lt;b&gt;Vagal: cortar o que não vende.&lt;/b&gt; ABERTO 16/10, TESTE A/B e VÍDEOS DR. ALEXANDRE gastaram R$ 3.732 para 3 vendas. Passar essa verba para Hard Copy Lote 1 e 2 (≈ R$ 340 por venda). Só pausar, nunca excluir.&lt;/li&gt;
+      &lt;li&gt;&lt;b&gt;Pós: continuar escalando e pausar a 5 VÍDEOS NOVOS.&lt;/b&gt; Ela ainda gastou R$ 1.334 para 8 leads (R$ 167 cada, acima do teto). A 5 CAMPEÕES (R$ 28 por lead) e a 6 VÍDEOS NOVOS (R$ 77 por lead) já fazem o trabalho.&lt;/li&gt;
+    &lt;/ol&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;card&quot;&gt;
+  &lt;h2&gt;O plano da semana passada foi cumprido?&lt;/h2&gt;
+  &lt;div class=&quot;tab&quot;&gt;&lt;table&gt;
+    &lt;tr&gt;&lt;th&gt;O que foi pedido&lt;/th&gt;&lt;th&gt;O que aconteceu&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Pós: mais verba na campanha que traz lead barato&lt;/td&gt;&lt;td&gt;Verba da Pós de R$ 2.625 para R$ 4.795 e leads de 64 para 88, com o lead ainda abaixo de R$ 80&lt;/td&gt;&lt;td&gt;&lt;span class=&quot;tag s&quot;&gt;feito&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Pós: pausar a 5 VÍDEOS NOVOS&lt;/td&gt;&lt;td&gt;Continuou no ar: R$ 1.334 e 8 leads (R$ 167 por lead)&lt;/td&gt;&lt;td&gt;&lt;span class=&quot;tag n&quot;&gt;não feito&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Vagal: voltar a verba para ≈ R$ 900 por dia&lt;/td&gt;&lt;td&gt;De 07 a 11/12 ficou entre R$ 1.460 e R$ 2.060 por dia. Desceu para R$ 905 a R$ 1.094 só em 12 e 13/12&lt;/td&gt;&lt;td&gt;&lt;span class=&quot;tag p&quot;&gt;tarde&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Vagal: tirar verba da VSL&lt;/td&gt;&lt;td&gt;A VSL caiu para R$ 580 na semana (1 venda)&lt;/td&gt;&lt;td&gt;&lt;span class=&quot;tag s&quot;&gt;feito&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Recuperar carrinho&lt;/td&gt;&lt;td&gt;Os carrinhos abandonados subiram de 6 para 19 (14 do Vagal). Não há sinal de recuperação rodando&lt;/td&gt;&lt;td&gt;&lt;span class=&quot;tag n&quot;&gt;conferir&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+  &lt;/table&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;card&quot;&gt;
+  &lt;h2&gt;Pós-graduação&lt;/h2&gt;
+  &lt;p&gt;Regra: campanha de vendas que busca lead com comportamento de compra. Custo por lead bom até R$ 80, teto de R$ 100. Meta: 10 leads por dia e 70 na semana.&lt;/p&gt;
+  &lt;div class=&quot;dias&quot;&gt;
+    &lt;div class=&quot;meta&quot; style=&quot;bottom:62.5%&quot;&gt;&lt;em&gt;meta 10/dia&lt;/em&gt;&lt;/div&gt;
+    &lt;div class=&quot;b&quot;&gt;&lt;span&gt;16&lt;/span&gt;&lt;i style=&quot;height:100%&quot;&gt;&lt;/i&gt;&lt;/div&gt;
+    &lt;div class=&quot;b&quot;&gt;&lt;span&gt;5&lt;/span&gt;&lt;i class=&quot;abaixo&quot; style=&quot;height:31.3%&quot;&gt;&lt;/i&gt;&lt;/div&gt;
+    &lt;div class=&quot;b&quot;&gt;&lt;span&gt;7&lt;/span&gt;&lt;i class=&quot;abaixo&quot; style=&quot;height:43.8%&quot;&gt;&lt;/i&gt;&lt;/div&gt;
+    &lt;div class=&quot;b&quot;&gt;&lt;span&gt;12&lt;/span&gt;&lt;i style=&quot;height:75%&quot;&gt;&lt;/i&gt;&lt;/div&gt;
+    &lt;div class=&quot;b&quot;&gt;&lt;span&gt;16&lt;/span&gt;&lt;i style=&quot;height:100%&quot;&gt;&lt;/i&gt;&lt;/div&gt;
+    &lt;div class=&quot;b&quot;&gt;&lt;span&gt;16&lt;/span&gt;&lt;i style=&quot;height:100%&quot;&gt;&lt;/i&gt;&lt;/div&gt;
+    &lt;div class=&quot;b&quot;&gt;&lt;span&gt;16&lt;/span&gt;&lt;i style=&quot;height:100%&quot;&gt;&lt;/i&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;rot&quot;&gt;&lt;div&gt;07/12&lt;/div&gt;&lt;div&gt;08/12&lt;/div&gt;&lt;div&gt;09/12&lt;/div&gt;&lt;div&gt;10/12&lt;/div&gt;&lt;div&gt;11/12&lt;/div&gt;&lt;div&gt;12/12&lt;/div&gt;&lt;div&gt;13/12&lt;/div&gt;&lt;/div&gt;
+  &lt;div class=&quot;tab&quot;&gt;&lt;table&gt;
+    &lt;tr&gt;&lt;th&gt;&lt;/th&gt;&lt;th class=&quot;n&quot;&gt;07–13/12&lt;/th&gt;&lt;th class=&quot;n&quot;&gt;30/11–06/12&lt;/th&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Leads&lt;/td&gt;&lt;td class=&quot;n ok&quot;&gt;&lt;b&gt;88&lt;/b&gt; (126%)&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;64 (91%)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Custo por lead&lt;/td&gt;&lt;td class=&quot;n ok&quot;&gt;R$ 54,48&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;R$ 41,01&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Investido&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;R$ 4.795&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;R$ 2.625&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Vendas novas (Voomp)&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;9 · R$ 34.991&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;7 · R$ 10.302&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;ROAS do tráfego&lt;/td&gt;&lt;td class=&quot;n ok&quot;&gt;&lt;b&gt;7,3×&lt;/b&gt;&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;3,9×&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Recorrência (parcelas)&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;28 · R$ 14.138&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;34 · R$ 17.201&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Aguardando (Pix/boleto)&lt;/td&gt;&lt;td class=&quot;n medio&quot;&gt;26 · R$ 13.560&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;14 · R$ 8.090&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Recusados ou não pagos&lt;/td&gt;&lt;td class=&quot;n medio&quot;&gt;9&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;4&lt;/td&gt;&lt;/tr&gt;
+  &lt;/table&gt;&lt;/div&gt;
+  &lt;h3&gt;Por campanha (gasto de 07 a 12/12; o dia 13 ainda não entrou no detalhe)&lt;/h3&gt;
+  &lt;div class=&quot;tab&quot;&gt;&lt;table&gt;
+    &lt;tr&gt;&lt;th&gt;Campanha&lt;/th&gt;&lt;th class=&quot;n&quot;&gt;Investido&lt;/th&gt;&lt;th class=&quot;n&quot;&gt;Leads&lt;/th&gt;&lt;th class=&quot;n&quot;&gt;Custo por lead&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;5 CAMPEÕES (16/11)&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;R$ 1.367&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;48&lt;/td&gt;&lt;td class=&quot;n ok&quot;&gt;&lt;b&gt;R$ 28&lt;/b&gt;&lt;/td&gt;&lt;td&gt;escalar&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;6 VÍDEOS NOVOS (09/12)&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;R$ 1.230&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;16&lt;/td&gt;&lt;td class=&quot;n ok&quot;&gt;R$ 77&lt;/td&gt;&lt;td&gt;manter (7 compras no pixel)&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;5 VÍDEOS NOVOS (02/12)&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;R$ 1.334&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;8&lt;/td&gt;&lt;td class=&quot;n ruim&quot;&gt;&lt;b&gt;R$ 167&lt;/b&gt;&lt;/td&gt;&lt;td&gt;pausar&lt;/td&gt;&lt;/tr&gt;
+  &lt;/table&gt;&lt;/div&gt;
+  &lt;div class=&quot;leitura&quot;&gt;&lt;b&gt;Leitura de dona:&lt;/b&gt; a Pós é hoje o melhor dinheiro da empresa: cada R$ 1 de tráfego voltou R$ 7,30 em venda nova, sem contar a recorrência. A página carrega melhor (73% dos cliques, eram 64%), mas a taxa de página → lead caiu de 8% para 5%: entrou mais gente fria com a verba maior. Isso é normal enquanto o lead ficar abaixo de R$ 80. &lt;b&gt;Dinheiro parado:&lt;/b&gt; 26 cobranças aguardando (R$ 13.560) e 9 recusadas. O comercial deve ligar para cada uma esta semana.&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;card&quot;&gt;
+  &lt;h2&gt;Vagal&lt;/h2&gt;
+  &lt;div class=&quot;tab&quot;&gt;&lt;table&gt;
+    &lt;tr&gt;&lt;th&gt;&lt;/th&gt;&lt;th class=&quot;n&quot;&gt;07–13/12&lt;/th&gt;&lt;th class=&quot;n&quot;&gt;30/11–06/12&lt;/th&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Investido&lt;/td&gt;&lt;td class=&quot;n ruim&quot;&gt;R$ 10.893&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;R$ 6.176&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Vendas reais (Greenn)&lt;/td&gt;&lt;td class=&quot;n ruim&quot;&gt;&lt;b&gt;19&lt;/b&gt;&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;28&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Custo por venda&lt;/td&gt;&lt;td class=&quot;n ruim&quot;&gt;&lt;b&gt;R$ 573&lt;/b&gt; (teto R$ 293)&lt;/td&gt;&lt;td class=&quot;n ok&quot;&gt;R$ 221&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Faturado&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;R$ 12.553&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;R$ 19.516&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;ROAS&lt;/td&gt;&lt;td class=&quot;n ruim&quot;&gt;1,15×&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;3,16×&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Página carregada&lt;/td&gt;&lt;td class=&quot;n ok&quot;&gt;82%&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;82%&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Página → checkout&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;10%&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;10%&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Checkout → compra&lt;/td&gt;&lt;td class=&quot;n ruim&quot;&gt;&lt;b&gt;14%&lt;/b&gt;&lt;/td&gt;&lt;td class=&quot;n ok&quot;&gt;32%&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Carrinhos abandonados&lt;/td&gt;&lt;td class=&quot;n ruim&quot;&gt;14&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;5&lt;/td&gt;&lt;/tr&gt;
+  &lt;/table&gt;&lt;/div&gt;
+  &lt;div class=&quot;ruimbox&quot;&gt;&lt;b&gt;Onde quebrou:&lt;/b&gt; anúncio e página seguem iguais. O que mudou foi depois do clique em comprar: 138 pessoas abriram o checkout e só 19 pagaram. Foi a semana em que a Black acabou. Conferir hoje se o preço, a oferta, o cronômetro ou o Pix do checkout mudaram, ou se há erro no pagamento.&lt;/div&gt;
+  &lt;h3&gt;Vendas reais por campanha (gasto de 07 a 12/12)&lt;/h3&gt;
+  &lt;div class=&quot;tab&quot;&gt;&lt;table&gt;
+    &lt;tr&gt;&lt;th&gt;Campanha&lt;/th&gt;&lt;th class=&quot;n&quot;&gt;Investido&lt;/th&gt;&lt;th class=&quot;n&quot;&gt;Vendas&lt;/th&gt;&lt;th class=&quot;n&quot;&gt;Custo por venda&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;HARD COPY · LOTE 1 (26/11)&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;R$ 1.017&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;3&lt;/td&gt;&lt;td class=&quot;n ok&quot;&gt;≈ R$ 339&lt;/td&gt;&lt;td&gt;manter&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;HARD COPY · LOTE 2 (03/12)&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;R$ 1.352&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;4&lt;/td&gt;&lt;td class=&quot;n ok&quot;&gt;≈ R$ 338&lt;/td&gt;&lt;td&gt;manter&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;VENCEDORES (15/11)&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;R$ 2.017&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;5&lt;/td&gt;&lt;td class=&quot;n medio&quot;&gt;≈ R$ 403&lt;/td&gt;&lt;td&gt;segurar&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;CAMPEÕES PERÍODO MÁXIMO (08/12)&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;R$ 1.102&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;2&lt;/td&gt;&lt;td class=&quot;n ruim&quot;&gt;≈ R$ 551&lt;/td&gt;&lt;td&gt;observar 3 dias&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;VSL (5 criativos + 6 formatos)&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;R$ 580&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;1&lt;/td&gt;&lt;td class=&quot;n ruim&quot;&gt;≈ R$ 580&lt;/td&gt;&lt;td&gt;pausar&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;VÍDEOS DR. ALEXANDRE (23/10)&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;R$ 956&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;1&lt;/td&gt;&lt;td class=&quot;n ruim&quot;&gt;≈ R$ 956&lt;/td&gt;&lt;td&gt;pausar&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;TESTE A/B PÁGINA (16/11)&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;R$ 1.300&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;1&lt;/td&gt;&lt;td class=&quot;n ruim&quot;&gt;≈ R$ 1.300&lt;/td&gt;&lt;td&gt;pausar&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;ABERTO (16/10)&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;R$ 1.476&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;1&lt;/td&gt;&lt;td class=&quot;n ruim&quot;&gt;≈ R$ 1.476&lt;/td&gt;&lt;td&gt;pausar&lt;/td&gt;&lt;/tr&gt;
+  &lt;/table&gt;&lt;/div&gt;
+  &lt;p style=&quot;font-size:13px;color:var(--cinza)&quot;&gt;Nenhuma campanha do Vagal ficou abaixo do teto nesta semana. As vendas aparecem pelo nome da campanha que chega no checkout da Greenn. Algumas campanhas trocaram de nome depois da Black (saiu o [BLACK]), e somei as duas versões.&lt;/p&gt;
+  &lt;div class=&quot;leitura&quot;&gt;&lt;b&gt;Leitura de dona:&lt;/b&gt; com o checkout convertendo 14%, nenhuma campanha consegue vender dentro do teto. Pôr mais verba agora só aumenta o prejuízo. Primeiro conserta o checkout e recupera os carrinhos; depois volta a escalar o Hard Copy, que segue sendo o melhor criativo.&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;card&quot;&gt;
+  &lt;h2&gt;Funil por produto (07 a 13/12)&lt;/h2&gt;
+  &lt;div class=&quot;tab&quot;&gt;&lt;table&gt;
+    &lt;tr&gt;&lt;th&gt;Etapa&lt;/th&gt;&lt;th class=&quot;n&quot;&gt;Pós-graduação&lt;/th&gt;&lt;th class=&quot;n&quot;&gt;Vagal&lt;/th&gt;&lt;th class=&quot;n&quot;&gt;tDCS&lt;/th&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Cliques no anúncio&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;2.445&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;1.653&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;242&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Viram a página carregada&lt;/td&gt;&lt;td class=&quot;n medio&quot;&gt;1.773 · 73%&lt;/td&gt;&lt;td class=&quot;n ok&quot;&gt;1.360 · 82%&lt;/td&gt;&lt;td class=&quot;n ok&quot;&gt;225 · 93%&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Viraram lead&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;88 · 5% da página&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;—&lt;/td&gt;&lt;td class=&quot;n ok&quot;&gt;28 · 12% da página&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Foram para o checkout&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;12&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;138 · 10% da página&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;—&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Compraram (venda real)&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;9&lt;/td&gt;&lt;td class=&quot;n ruim&quot;&gt;19 · 14% do checkout&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;0&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Carrinhos abandonados&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;5&lt;/td&gt;&lt;td class=&quot;n ruim&quot;&gt;14&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;0&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Pixel × venda real&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;13 × 9&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;15 × 19&lt;/td&gt;&lt;td class=&quot;n&quot;&gt;—&lt;/td&gt;&lt;/tr&gt;
+  &lt;/table&gt;&lt;/div&gt;
+  &lt;p&gt;A Pós vende pelo comercial, então o checkout dela é pequeno. O que importa nela é o lead e a cobrança. O pixel da Pós agora está perto do real (13 × 9). Na semana passada eram 36 × 7.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;card&quot;&gt;
+  &lt;h2&gt;tDCS&lt;/h2&gt;
+  &lt;p&gt;A campanha de leads está no ar desde 07/12: &lt;b&gt;28 leads a R$ 27&lt;/b&gt; cada (R$ 763), com 93% da página carregando e 12% de quem vê a página virando lead. Ainda não tem venda nem meta. &lt;b&gt;Falta definir o custo por lead alvo e quem atende esses leads.&lt;/b&gt; No painel, o produto ainda está marcado como pausado.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;card&quot;&gt;
+  &lt;h2&gt;Dezembro até agora (01 a 14/12)&lt;/h2&gt;
+  &lt;div class=&quot;kpis&quot; style=&quot;margin:0&quot;&gt;
+    &lt;div class=&quot;kpi&quot;&gt;&lt;div class=&quot;r&quot;&gt;Faturado&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;R$ 106.865&lt;/div&gt;&lt;div class=&quot;s&quot;&gt;R$ 76.625 em vendas novas + R$ 30.240 de recorrência&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;kpi&quot;&gt;&lt;div class=&quot;r&quot;&gt;Projeção do mês&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;≈ R$ 244 mil&lt;/div&gt;&lt;div class=&quot;s&quot;&gt;no ritmo atual · sem meta definida&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;kpi&quot;&gt;&lt;div class=&quot;r&quot;&gt;Investido&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;R$ 24.191&lt;/div&gt;&lt;div class=&quot;s&quot;&gt;projeção ≈ R$ 55 mil&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;kpi&quot;&gt;&lt;div class=&quot;r&quot;&gt;ROAS do tráfego&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;3,17×&lt;/div&gt;&lt;div class=&quot;s&quot;&gt;régua 3×&lt;/div&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;card&quot;&gt;
+  &lt;h2&gt;Plano da semana 14 a 20/12: ordens para a equipe&lt;/h2&gt;
+  &lt;p&gt;Da que mais traz dinheiro para a que menos. &lt;b&gt;Para tirar algo do ar, só pausar&lt;/b&gt;, nunca excluir, e só com o substituto vendendo.&lt;/p&gt;
+  &lt;ol&gt;
+    &lt;li&gt;&lt;b&gt;Checkout do Vagal (hoje).&lt;/b&gt; Compra de teste no celular, conferir preço, oferta, Pix e parcelamento depois da Black, e ver na Greenn o motivo das 14 desistências. &lt;span class=&quot;imp&quot;&gt;voltar a 30% = ≈ 20 vendas a mais por semana&lt;/span&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;b&gt;Recuperar carrinhos e cobranças.&lt;/b&gt; Vagal: mensagem no WhatsApp em até 1 hora para quem abandonou. Pós: o comercial liga para as 26 cobranças aguardando e as 9 recusadas. &lt;span class=&quot;imp&quot;&gt;≈ R$ 13 mil parados na Pós&lt;/span&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;b&gt;Vagal: verba em ≈ R$ 900 por dia&lt;/b&gt;, concentrada em Hard Copy Lote 1 e 2 e Vencedores. Pausar ABERTO 16/10, TESTE A/B, VÍDEOS DR. ALEXANDRE e as duas VSL. &lt;span class=&quot;imp&quot;&gt;≈ R$ 4 mil por semana sem desperdício&lt;/span&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;b&gt;Pós: pausar a 5 VÍDEOS NOVOS&lt;/b&gt; e passar a verba para a 5 CAMPEÕES. Subir aos poucos enquanto o lead ficar abaixo de R$ 80. Alvo: 15 leads por dia.&lt;/li&gt;
+    &lt;li&gt;&lt;b&gt;tDCS:&lt;/b&gt; definir o custo por lead alvo e quem atende os leads, antes de aumentar a verba.&lt;/li&gt;
+    &lt;li&gt;&lt;b&gt;Meta de dezembro:&lt;/b&gt; definir um número para o painel mostrar quanto falta. Hoje a projeção é de ≈ R$ 244 mil.&lt;/li&gt;
+  &lt;/ol&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;rodape&quot;&gt;Relatório fechado em 14/12/2026. Os números ao vivo estão no painel de vendas, aba Semana passada.&lt;/div&gt;
+&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"
+      onload="var f=this;function a(){try{f.style.height=f.contentDocument.documentElement.scrollHeight+'px'}catch(e){}};a();setTimeout(a,300);"></iframe>
+  </div>
+  <script>document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('[data-p="rs"]'))setTimeout(function(){var f=document.getElementById('rs-frame');try{f.style.height=f.contentDocument.documentElement.scrollHeight+'px'}catch(x){}},80)});</script>
+  <!-- ============ /PAINEL RS ============ -->
   <!-- ============ PAINEL 9 — VAGAL · VÍDEOS DE TODO O PERÍODO ============ -->
   <div class="panel" id="p9">
   <div class="note" style="margin-top:18px">
