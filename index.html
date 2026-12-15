@@ -313,6 +313,7 @@
 
 
 
+
   <!-- ============ PAINEL 10 — VISÃO GERAL E PRODUTOS ============ -->
   <div class="viz-root">
 <style>
@@ -483,7 +484,28 @@
   <div class="panel active" id="pr"><div class="perbar" role="tablist" aria-label="Período"><button data-per="mes" class="on">Dezembro até 14/12</button><button data-per="mesant" class="">Novembro completo</button><button data-per="7d" class="">Últimos 7 dias · 08/12 a 14/12</button></div>
   <div class="perv" data-per="mes">
     <div class="mhead"><h2>Visão geral de dezembro</h2><span>01/12 a 14/12/2026 · comparado com os mesmos dias de novembro</span></div>
-
+<style>
+    .kq{margin:6px 0 22px}.kq-top{display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;justify-content:space-between;margin-bottom:10px}
+    .kq-top h2{margin:0}.kq-leg{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+    .kq-leg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+    .kq-row{background:var(--card,#fff);border:1px solid var(--ring);border-radius:16px;padding:14px 16px;margin-bottom:12px}
+    .kq-h{display:flex;align-items:center;gap:10px;margin-bottom:10px}.kq-h i{width:12px;height:12px;border-radius:4px;flex:none}
+    .kq-h div{flex:1}.kq-h b{font-size:16px}.kq-h small{display:block;color:var(--muted);font-size:12px}
+    .kq-st{font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;color:#fff}
+    .kq-st-good{background:var(--good)}.kq-st-warn{background:var(--warn);color:#000}.kq-st-crit{background:var(--crit)}.kq-st-none{background:var(--muted)}
+    .kq-ks{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
+    .kq-k{border-radius:12px;padding:9px 11px;border:1px solid var(--ring);border-left-width:5px;background:var(--surface,#fff)}
+    .kq-k small{display:block;font-size:11.5px;color:var(--muted)}.kq-k b{display:block;font-size:19px;font-variant-numeric:tabular-nums}
+    .kq-k em{display:block;font-style:normal;font-size:11px;color:var(--muted)}
+    .kq-good{border-left-color:var(--good);background:color-mix(in srgb,var(--good) 9%,transparent)}
+    .kq-warn{border-left-color:var(--warn);background:color-mix(in srgb,var(--warn) 14%,transparent)}
+    .kq-crit{border-left-color:var(--crit);background:color-mix(in srgb,var(--crit) 10%,transparent)}
+    .kq-none{border-left-color:var(--line)}
+    .kq-g{margin-top:10px;font-size:13.5px;padding:9px 12px;border-radius:10px}
+    .kq-g-crit{background:color-mix(in srgb,var(--crit) 10%,transparent)}.kq-g-warn{background:color-mix(in srgb,var(--warn) 14%,transparent)}
+    .kq-g-good{background:color-mix(in srgb,var(--good) 9%,transparent)}
+    .kq-f{margin-top:6px;font-size:11.5px;color:var(--muted)}
+    </style><div class="kq"><div class="kq-top"><h2>KPIs por produto · dezembro</h2><div class="kq-leg"><span><i style="background:var(--good)"></i>dentro da meta</span><span><i style="background:var(--warn)"></i>perto do limite</span><span><i style="background:var(--crit)"></i>fora · gargalo</span><span><i style="background:var(--line)"></i>sem meta</span></div></div><div class="kq-row"><div class="kq-h"><i style="background:var(--s1)"></i><div><b>Vagal</b><small>venda direta</small></div><span class="kq-st kq-st-crit">Atenção</span></div><div class="kq-ks"><div class="kq-k kq-none"><small>Investido</small><b>R$ 16.836</b></div><div class="kq-k kq-none"><small>Vendas reais</small><b>41</b><em>R$ 27.887</em></div><div class="kq-k kq-crit"><small>Custo por venda</small><b>R$ 410,62</b><em>teto R$ 293</em></div><div class="kq-k kq-warn"><small>ROAS</small><b>1,66x</b><em>bom a partir de 2x</em></div><div class="kq-k kq-warn"><small>Checkout → venda</small><b>19%</b><em>218 checkouts</em></div></div><div class="kq-g kq-g-crit"><b>Gargalo:</b> o custo por venda: R$ 410,62, acima do teto de R$ 293. Tirar verba dos criativos caros e concentrar nos que vendem abaixo do teto.</div><div class="kq-f">CPA: teto de R$ 293,42 (ROI 2, perfil do Vagal). ROAS: 2 é o empate da regra ROI 2. Checkout → venda: régua proposta (25% bom, abaixo de 15% é gargalo).</div></div><div class="kq-row"><div class="kq-h"><i style="background:var(--s2)"></i><div><b>Pós-graduação</b><small>Black + venda direta · Voomp</small></div><span class="kq-st kq-st-warn">Acompanhar</span></div><div class="kq-ks"><div class="kq-k kq-none"><small>Investido</small><b>R$ 7.862</b></div><div class="kq-k kq-good"><small>Leads</small><b>151</b><em>meta 140 (108%)</em></div><div class="kq-k kq-good"><small>Custo por lead</small><b>R$ 52,07</b><em>bom até R$ 80 · teto R$ 100</em></div><div class="kq-k kq-none"><small>Vendas novas</small><b>13</b><em>R$ 43.638</em></div><div class="kq-k kq-good"><small>ROAS vendas novas</small><b>5,55x</b><em>bom a partir de 3x</em></div><div class="kq-k kq-warn"><small>Cobranças em aberto</small><b>39</b><em>R$ 20.650</em></div></div><div class="kq-g kq-g-warn"><b>Gargalo:</b> o fechamento: 39 cobranças em aberto (R$ 20.650). Cada uma precisa de um contato do comercial.</div><div class="kq-f">CPL: bom até R$ 80, teto R$ 100, meta de 10 leads por dia (dona, 09/12). ROAS das vendas novas: régua proposta (3x bom, abaixo de 2x é alerta).</div></div><div class="kq-row"><div class="kq-h"><i style="background:var(--s4)"></i><div><b>tDCS</b><small>captação de leads</small></div><span class="kq-st kq-st-good">Saudável</span></div><div class="kq-ks"><div class="kq-k kq-none"><small>Investido</small><b>R$ 885</b></div><div class="kq-k kq-none"><small>Leads</small><b>32</b><em>sem meta definida</em></div><div class="kq-k kq-good"><small>Custo por lead</small><b>R$ 27,66</b><em>proposta: até R$ 30</em></div><div class="kq-k kq-none"><small>Vendas reais</small><b>1</b><em>R$ 4.497</em></div></div><div class="kq-g kq-g-good"><b>Sem gargalo:</b> todos os KPIs com régua estão no verde.</div><div class="kq-f">CPL: régua proposta (até R$ 30). Falta a meta de leads do tDCS.</div></div><div class="note">Investido com o imposto do Meta (13,83%). Vendas = vendas reais na Greenn e na Voomp, não o pixel. Leads e checkouts vêm do Meta.</div></div>
     <div class="socios">
       <div class="sc-head"><div><div class="sc-kick">Visão dos sócios</div><h2>Faturamento × tráfego em dezembro</h2></div>
         <div class="sc-fonte">Venda real na Greenn + Voomp · tráfego = gasto do Meta com imposto (× 1,1383)</div></div>
@@ -556,7 +578,28 @@
   </div>
   <div class="perv" data-per="mesant">
     <div class="mhead"><h2>Visão geral de novembro</h2><span>01/11 a 30/11/2026 · comparado com outubro inteiro</span></div>
-
+<style>
+    .kq{margin:6px 0 22px}.kq-top{display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;justify-content:space-between;margin-bottom:10px}
+    .kq-top h2{margin:0}.kq-leg{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+    .kq-leg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+    .kq-row{background:var(--card,#fff);border:1px solid var(--ring);border-radius:16px;padding:14px 16px;margin-bottom:12px}
+    .kq-h{display:flex;align-items:center;gap:10px;margin-bottom:10px}.kq-h i{width:12px;height:12px;border-radius:4px;flex:none}
+    .kq-h div{flex:1}.kq-h b{font-size:16px}.kq-h small{display:block;color:var(--muted);font-size:12px}
+    .kq-st{font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;color:#fff}
+    .kq-st-good{background:var(--good)}.kq-st-warn{background:var(--warn);color:#000}.kq-st-crit{background:var(--crit)}.kq-st-none{background:var(--muted)}
+    .kq-ks{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
+    .kq-k{border-radius:12px;padding:9px 11px;border:1px solid var(--ring);border-left-width:5px;background:var(--surface,#fff)}
+    .kq-k small{display:block;font-size:11.5px;color:var(--muted)}.kq-k b{display:block;font-size:19px;font-variant-numeric:tabular-nums}
+    .kq-k em{display:block;font-style:normal;font-size:11px;color:var(--muted)}
+    .kq-good{border-left-color:var(--good);background:color-mix(in srgb,var(--good) 9%,transparent)}
+    .kq-warn{border-left-color:var(--warn);background:color-mix(in srgb,var(--warn) 14%,transparent)}
+    .kq-crit{border-left-color:var(--crit);background:color-mix(in srgb,var(--crit) 10%,transparent)}
+    .kq-none{border-left-color:var(--line)}
+    .kq-g{margin-top:10px;font-size:13.5px;padding:9px 12px;border-radius:10px}
+    .kq-g-crit{background:color-mix(in srgb,var(--crit) 10%,transparent)}.kq-g-warn{background:color-mix(in srgb,var(--warn) 14%,transparent)}
+    .kq-g-good{background:color-mix(in srgb,var(--good) 9%,transparent)}
+    .kq-f{margin-top:6px;font-size:11.5px;color:var(--muted)}
+    </style><div class="kq"><div class="kq-top"><h2>KPIs por produto · novembro</h2><div class="kq-leg"><span><i style="background:var(--good)"></i>dentro da meta</span><span><i style="background:var(--warn)"></i>perto do limite</span><span><i style="background:var(--crit)"></i>fora · gargalo</span><span><i style="background:var(--line)"></i>sem meta</span></div></div><div class="kq-row"><div class="kq-h"><i style="background:var(--s1)"></i><div><b>Vagal</b><small>venda direta</small></div><span class="kq-st kq-st-good">Saudável</span></div><div class="kq-ks"><div class="kq-k kq-none"><small>Investido</small><b>R$ 35.093</b></div><div class="kq-k kq-none"><small>Vendas reais</small><b>127</b><em>R$ 88.319</em></div><div class="kq-k kq-good"><small>Custo por venda</small><b>R$ 276,32</b><em>teto R$ 293</em></div><div class="kq-k kq-good"><small>ROAS</small><b>2,52x</b><em>bom a partir de 2x</em></div><div class="kq-k kq-good"><small>Checkout → venda</small><b>32%</b><em>391 checkouts</em></div></div><div class="kq-g kq-g-good"><b>Sem gargalo:</b> todos os KPIs com régua estão no verde.</div><div class="kq-f">CPA: teto de R$ 293,42 (ROI 2, perfil do Vagal). ROAS: 2 é o empate da regra ROI 2. Checkout → venda: régua proposta (25% bom, abaixo de 15% é gargalo).</div></div><div class="kq-row"><div class="kq-h"><i style="background:var(--s2)"></i><div><b>Pós-graduação</b><small>Black + venda direta · Voomp</small></div><span class="kq-st kq-st-warn">Acompanhar</span></div><div class="kq-ks"><div class="kq-k kq-none"><small>Investido</small><b>R$ 8.884</b></div><div class="kq-k kq-good"><small>Leads</small><b>316</b><em>meta 300 (105%)</em></div><div class="kq-k kq-good"><small>Custo por lead</small><b>R$ 28,11</b><em>bom até R$ 80 · teto R$ 100</em></div><div class="kq-k kq-none"><small>Vendas novas</small><b>41</b><em>R$ 131.571</em></div><div class="kq-k kq-good"><small>ROAS vendas novas</small><b>14,81x</b><em>bom a partir de 3x</em></div><div class="kq-k kq-warn"><small>Cobranças em aberto</small><b>45</b><em>R$ 23.566</em></div></div><div class="kq-g kq-g-warn"><b>Gargalo:</b> o fechamento: 45 cobranças em aberto (R$ 23.566). Cada uma precisa de um contato do comercial.</div><div class="kq-f">CPL: bom até R$ 80, teto R$ 100, meta de 10 leads por dia (dona, 09/12). ROAS das vendas novas: régua proposta (3x bom, abaixo de 2x é alerta).</div></div><div class="kq-row"><div class="kq-h"><i style="background:var(--s4)"></i><div><b>tDCS</b><small>captação de leads</small></div><span class="kq-st kq-st-good">Saudável</span></div><div class="kq-ks"><div class="kq-k kq-none"><small>Investido</small><b>R$ 4.672</b></div><div class="kq-k kq-none"><small>Leads</small><b>228</b><em>sem meta definida</em></div><div class="kq-k kq-good"><small>Custo por lead</small><b>R$ 20,49</b><em>proposta: até R$ 30</em></div><div class="kq-k kq-none"><small>Vendas reais</small><b>3</b><em>R$ 5.422</em></div></div><div class="kq-g kq-g-good"><b>Sem gargalo:</b> todos os KPIs com régua estão no verde.</div><div class="kq-f">CPL: régua proposta (até R$ 30). Falta a meta de leads do tDCS.</div></div><div class="kq-row"><div class="kq-h"><i style="background:var(--s3)"></i><div><b>Grupo de Estudo</b><small>captação de leads</small></div><span class="kq-st kq-st-none">Sem meta</span></div><div class="kq-ks"><div class="kq-k kq-none"><small>Investido</small><b>R$ 203</b></div><div class="kq-k kq-none"><small>Leads</small><b>106</b><em>sem meta definida</em></div><div class="kq-k kq-none"><small>Custo por lead</small><b>R$ 1,92</b><em>sem régua</em></div><div class="kq-k kq-none"><small>Vendas reais</small><b>0</b><em>R$ 0</em></div></div><div class="kq-g"><b>Sem meta:</b> defina a meta deste produto para os KPIs ganharem cor.</div><div class="kq-f">Sem régua aprovada.</div></div><div class="note">Investido com o imposto do Meta (13,83%). Vendas = vendas reais na Greenn e na Voomp, não o pixel. Leads e checkouts vêm do Meta.</div></div>
     <div class="socios">
       <div class="sc-head"><div><div class="sc-kick">Visão dos sócios</div><h2>Faturamento × tráfego em novembro</h2></div>
         <div class="sc-fonte">Venda real na Greenn + Voomp · tráfego = gasto do Meta com imposto (× 1,1383)</div></div>
@@ -608,7 +651,28 @@
   </div>
   <div class="perv" data-per="7d">
     <div class="mhead"><h2>Visão geral dos últimos 7 dias</h2><span>08/12 a 14/12/2026 · comparado com os 7 dias anteriores</span></div>
-
+<style>
+    .kq{margin:6px 0 22px}.kq-top{display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;justify-content:space-between;margin-bottom:10px}
+    .kq-top h2{margin:0}.kq-leg{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+    .kq-leg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+    .kq-row{background:var(--card,#fff);border:1px solid var(--ring);border-radius:16px;padding:14px 16px;margin-bottom:12px}
+    .kq-h{display:flex;align-items:center;gap:10px;margin-bottom:10px}.kq-h i{width:12px;height:12px;border-radius:4px;flex:none}
+    .kq-h div{flex:1}.kq-h b{font-size:16px}.kq-h small{display:block;color:var(--muted);font-size:12px}
+    .kq-st{font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;color:#fff}
+    .kq-st-good{background:var(--good)}.kq-st-warn{background:var(--warn);color:#000}.kq-st-crit{background:var(--crit)}.kq-st-none{background:var(--muted)}
+    .kq-ks{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
+    .kq-k{border-radius:12px;padding:9px 11px;border:1px solid var(--ring);border-left-width:5px;background:var(--surface,#fff)}
+    .kq-k small{display:block;font-size:11.5px;color:var(--muted)}.kq-k b{display:block;font-size:19px;font-variant-numeric:tabular-nums}
+    .kq-k em{display:block;font-style:normal;font-size:11px;color:var(--muted)}
+    .kq-good{border-left-color:var(--good);background:color-mix(in srgb,var(--good) 9%,transparent)}
+    .kq-warn{border-left-color:var(--warn);background:color-mix(in srgb,var(--warn) 14%,transparent)}
+    .kq-crit{border-left-color:var(--crit);background:color-mix(in srgb,var(--crit) 10%,transparent)}
+    .kq-none{border-left-color:var(--line)}
+    .kq-g{margin-top:10px;font-size:13.5px;padding:9px 12px;border-radius:10px}
+    .kq-g-crit{background:color-mix(in srgb,var(--crit) 10%,transparent)}.kq-g-warn{background:color-mix(in srgb,var(--warn) 14%,transparent)}
+    .kq-g-good{background:color-mix(in srgb,var(--good) 9%,transparent)}
+    .kq-f{margin-top:6px;font-size:11.5px;color:var(--muted)}
+    </style><div class="kq"><div class="kq-top"><h2>KPIs por produto · 7 dias</h2><div class="kq-leg"><span><i style="background:var(--good)"></i>dentro da meta</span><span><i style="background:var(--warn)"></i>perto do limite</span><span><i style="background:var(--crit)"></i>fora · gargalo</span><span><i style="background:var(--line)"></i>sem meta</span></div></div><div class="kq-row"><div class="kq-h"><i style="background:var(--s1)"></i><div><b>Vagal</b><small>venda direta</small></div><span class="kq-st kq-st-crit">Atenção</span></div><div class="kq-ks"><div class="kq-k kq-none"><small>Investido</small><b>R$ 10.082</b></div><div class="kq-k kq-none"><small>Vendas reais</small><b>17</b><em>R$ 11.159</em></div><div class="kq-k kq-crit"><small>Custo por venda</small><b>R$ 593,06</b><em>teto R$ 293</em></div><div class="kq-k kq-crit"><small>ROAS</small><b>1,11x</b><em>bom a partir de 2x</em></div><div class="kq-k kq-crit"><small>Checkout → venda</small><b>14%</b><em>119 checkouts</em></div></div><div class="kq-g kq-g-crit"><b>Gargalo:</b> o checkout: de 119 pessoas que chegaram ao checkout, só 17 compraram (14%). Recuperar abandono e rever a página de pagamento rende mais do que mais verba.</div><div class="kq-f">CPA: teto de R$ 293,42 (ROI 2, perfil do Vagal). ROAS: 2 é o empate da regra ROI 2. Checkout → venda: régua proposta (25% bom, abaixo de 15% é gargalo).</div></div><div class="kq-row"><div class="kq-h"><i style="background:var(--s2)"></i><div><b>Pós-graduação</b><small>Black + venda direta · Voomp</small></div><span class="kq-st kq-st-warn">Acompanhar</span></div><div class="kq-ks"><div class="kq-k kq-none"><small>Investido</small><b>R$ 5.024</b></div><div class="kq-k kq-good"><small>Leads</small><b>81</b><em>meta 70 (116%)</em></div><div class="kq-k kq-good"><small>Custo por lead</small><b>R$ 62,03</b><em>bom até R$ 80 · teto R$ 100</em></div><div class="kq-k kq-none"><small>Vendas novas</small><b>7</b><em>R$ 25.991</em></div><div class="kq-k kq-good"><small>ROAS vendas novas</small><b>5,17x</b><em>bom a partir de 3x</em></div><div class="kq-k kq-warn"><small>Cobranças em aberto</small><b>24</b><em>R$ 12.310</em></div></div><div class="kq-g kq-g-warn"><b>Gargalo:</b> o fechamento: 24 cobranças em aberto (R$ 12.310). Cada uma precisa de um contato do comercial.</div><div class="kq-f">CPL: bom até R$ 80, teto R$ 100, meta de 10 leads por dia (dona, 09/12). ROAS das vendas novas: régua proposta (3x bom, abaixo de 2x é alerta).</div></div><div class="kq-row"><div class="kq-h"><i style="background:var(--s4)"></i><div><b>tDCS</b><small>captação de leads</small></div><span class="kq-st kq-st-good">Saudável</span></div><div class="kq-ks"><div class="kq-k kq-none"><small>Investido</small><b>R$ 821</b></div><div class="kq-k kq-none"><small>Leads</small><b>28</b><em>sem meta definida</em></div><div class="kq-k kq-good"><small>Custo por lead</small><b>R$ 29,31</b><em>proposta: até R$ 30</em></div><div class="kq-k kq-none"><small>Vendas reais</small><b>0</b><em>R$ 0</em></div></div><div class="kq-g kq-g-good"><b>Sem gargalo:</b> todos os KPIs com régua estão no verde.</div><div class="kq-f">CPL: régua proposta (até R$ 30). Falta a meta de leads do tDCS.</div></div><div class="note">Investido com o imposto do Meta (13,83%). Vendas = vendas reais na Greenn e na Voomp, não o pixel. Leads e checkouts vêm do Meta.</div></div>
     <div class="socios">
       <div class="sc-head"><div><div class="sc-kick">Visão dos sócios</div><h2>Faturamento × tráfego nos últimos 7 dias</h2></div>
         <div class="sc-fonte">Venda real na Greenn + Voomp · tráfego = gasto do Meta com imposto (× 1,1383)</div></div>
