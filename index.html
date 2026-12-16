@@ -356,6 +356,7 @@
 
 
 
+
   <!-- ============ PAINEL 10 — VISÃO GERAL E PRODUTOS ============ -->
   <div class="viz-root">
 <style>
@@ -1517,7 +1518,7 @@
       // [16/12/2026] abrir uma aba pelo endereço (#pp, #rs, #vsl) e modo embutido (#pp-embed) para o painel de vendas ao vivo
       (function(){ var h = location.hash.slice(1); if (!h) return;
         if (h.indexOf('-embed') > 0) { document.body.classList.add('embed'); h = h.replace('-embed', ''); var st = document.createElement('style'); st.textContent = 'header.top,.tabs,.tg-rel{display:none!important} body{padding-top:6px!important}'; document.head.appendChild(st); }
-        var t = document.querySelector('.tab[data-p="' + h + '"]'); if (t) t.click(); else if (document.getElementById(h)) aba(h); })();
+        window.addEventListener('load', function(){ var t = document.querySelector('.tab[data-p="' + h + '"]'); if (document.getElementById(h)) aba(h); if (t) t.click(); window.scrollTo(0, 0); }); })();
     })();
   </script>
   <!-- ============ /PAINEL 10 ============ -->
