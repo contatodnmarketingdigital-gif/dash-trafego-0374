@@ -357,6 +357,7 @@
 
 
 
+
   <!-- ============ PAINEL 10 — VISÃO GERAL E PRODUTOS ============ -->
   <div class="viz-root">
 <style>
@@ -1516,9 +1517,11 @@
       document.querySelectorAll('.perbar button').forEach(b => b.classList.toggle('on', b.dataset.per === ini));
       produto('vagal');
       // [16/12/2026] abrir uma aba pelo endereço (#pp, #rs, #vsl) e modo embutido (#pp-embed) para o painel de vendas ao vivo
-      (function(){ var h = location.hash.slice(1); if (!h) return;
-        if (h.indexOf('-embed') > 0) { document.body.classList.add('embed'); h = h.replace('-embed', ''); var st = document.createElement('style'); st.textContent = 'header.top,.tabs,.tg-rel{display:none!important} body{padding-top:6px!important}'; document.head.appendChild(st); }
-        window.addEventListener('load', function(){ var t = document.querySelector('.tab[data-p="' + h + '"]'); if (document.getElementById(h)) aba(h); if (t) t.click(); window.scrollTo(0, 0); }); })();
+      (function(){
+        function abrir(){ var h = location.hash.slice(1); if (!h) return;
+          if (h.indexOf('-embed') > 0) { h = h.replace('-embed', ''); if (!document.body.classList.contains('embed')) { document.body.classList.add('embed'); var st = document.createElement('style'); st.textContent = 'header.top,.tabs,.tg-rel{display:none!important} body{padding-top:6px!important}'; document.head.appendChild(st); } }
+          var t = document.querySelector('.tab[data-p="' + h + '"]'); if (document.getElementById(h)) aba(h); if (t) t.click(); window.scrollTo(0, 0); }
+        window.addEventListener('load', abrir); window.addEventListener('hashchange', abrir); })();
     })();
   </script>
   <!-- ============ /PAINEL 10 ============ -->
