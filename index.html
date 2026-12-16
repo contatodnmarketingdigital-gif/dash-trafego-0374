@@ -170,7 +170,7 @@
     <button class="tab" data-p="pp">Por produto</button>
     <button class="tab" data-p="pe">Estratégia</button>
     <button class="tab" data-p="po">Orgânico comparativo</button>
-    <details><summary>Relatórios anteriores e da Black ▾</summary><div class="tg"><!--REL-->
+    <details class="tg-rel"><summary>Relatórios anteriores e da Black ▾</summary><div class="tg"><!--REL-->
       <button class="tab" data-p="p7">Black · Captação</button>
       <button class="tab" data-p="p8">Outubro · Criativos e testes</button>
       <button class="tab" data-p="p9">Vagal · Vídeos (todo o período)</button>
@@ -184,6 +184,7 @@
     <!--/REL--></div></details>
   </nav>
   <!-- ============ /TOPO ============ -->
+
 
 
 
@@ -1513,6 +1514,10 @@
       document.querySelectorAll('.perv').forEach(v => v.classList.toggle('on', v.dataset.per === ini));
       document.querySelectorAll('.perbar button').forEach(b => b.classList.toggle('on', b.dataset.per === ini));
       produto('vagal');
+      // [16/12/2026] abrir uma aba pelo endereço (#pp, #rs, #vsl) e modo embutido (#pp-embed) para o painel de vendas ao vivo
+      (function(){ var h = location.hash.slice(1); if (!h) return;
+        if (h.indexOf('-embed') > 0) { document.body.classList.add('embed'); h = h.replace('-embed', ''); var st = document.createElement('style'); st.textContent = 'header.top,.tabs,.tg-rel{display:none!important} body{padding-top:6px!important}'; document.head.appendChild(st); }
+        var t = document.querySelector('.tab[data-p="' + h + '"]'); if (t) t.click(); else if (document.getElementById(h)) aba(h); })();
     })();
   </script>
   <!-- ============ /PAINEL 10 ============ -->
